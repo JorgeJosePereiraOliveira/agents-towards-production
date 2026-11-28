@@ -1,5 +1,5 @@
 langchain==0.3.25
-langchain-community==0.3.24
+langchain-community==0.3.27
 langchain-core==0.3.61
 langchain-openai==0.3.18
 langgraph==0.4.3
